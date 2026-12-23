@@ -15,7 +15,7 @@ spec:
         app: python-app
     spec:
       containers:
-      - name: nginx
-        image: jperomingo/python-app:v1
+      - name: python-app
+        image: jperomingo/python-app:v2
         ports:
         - containerPort: 5000

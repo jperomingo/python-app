@@ -6,7 +6,7 @@ kind: Ingress
 metadata:
   name: python-app
 spec:
-  ingressClassName: nginx
+  ingressClassName: traefik
   rules:
   - host: "python-app.test.com"
     http:
@@ -17,4 +17,4 @@ spec:
           service:
             name: python-app
             port:
-              number: 8080
+              number: 80
