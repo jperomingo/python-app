@@ -17,12 +17,16 @@ global:
   domain: argocd.test.com
 
 certificate:
-  enabled: true
+  enabled: false
+
+configs:
+  params:
+    server.insecure: true
 
 server:
   ingress:
     annotations:
-      nginx.ingress.kubernetes.io/backend-protocol: "HTTPS"
+      traefik.ingress.kubernetes.io/service.serversscheme: https
     enabled: true
-    ingressClassName: nginx
-    tls: true  
+    ingressClassName: traefik
+    tls: false 

@@ -23,7 +23,7 @@ ingress:
   className: "traefik"
   annotations: {}
   hosts:
-    - host: localhost
+    - host: python-app.test.com
       paths:
         - path: /
           pathType: Prefix
