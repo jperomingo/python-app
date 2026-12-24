@@ -2,7 +2,7 @@ replicaCount: 1
 image:
   repository: jperomingo/python-app
   pullPolicy: IfNotPresent
-  tag: v1
+  tag: v2
 imagePullSecrets: []
 nameOverride: ""
 fullnameOverride: ""
@@ -20,10 +20,10 @@ service:
   port: 5000
 ingress:
   enabled: true
-  className: "nginx"
+  className: "traefik"
   annotations: {}
   hosts:
-    - host: python-app.test.com
+    - host: localhost
       paths:
         - path: /
           pathType: Prefix

@@ -8,8 +8,7 @@ metadata:
 spec:
   ingressClassName: traefik
   rules:
-  - host: "python-app.test.com"
-    http:
+  - http:
       paths:
       - path: /
         pathType: Prefix
